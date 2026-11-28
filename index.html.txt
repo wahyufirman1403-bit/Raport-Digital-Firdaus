@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>E-Raport Diniyah</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3157A4">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="E-Raport">
+<style>
+  html,body{margin:0;height:100%;background:#fff}
+  iframe{border:0;width:100%;height:100%;display:block}
+</style>
+</head>
+<body>
+<iframe src="https://script.google.com/macros/s/AKfycbz_lNIVEasMob7fhop5pl4pe60g1ggM5RVEtWxXMz5CrfHmFSs_G3EZaEN1ALfbtYxIMw/exec" allow="clipboard-write; fullscreen" title="E-Raport Diniyah"></iframe>
+<script>
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>
